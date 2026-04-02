@@ -1,0 +1,4 @@
+networkx>=3.6
+pymilvus>=2.6.11
+milvus-lite>=2.5.1
+setuptools>=68
